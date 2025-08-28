@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Program Hitung Luas Persegi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    input {
+      padding: 10px;
+      margin: 8px;
+      width: 120px;
+      text-align: center;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    h1 {
+      color: #333;
+    }
+    #hasil {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>=== Program Hitung Luas Persegi ===</h1>
+    <p>Masukkan panjang sisi persegi:</p>
+    <input type="number" id="sisi" placeholder="Panjang sisi"><br>
+    <button onclick="hitung()">Hitung Luas</button>
+    <p id="hasil"></p>
+  </div>
+
+  <script>
+    function hitung() {
+      let sisi = parseInt(document.getElementById("sisi").value);
+      if (isNaN(sisi)) {
+        document.getElementById("hasil").innerText = "⚠️ Masukkan angka yang valid!";
+      } else {
+        let luas = sisi * sisi;
+        document.getElementById("hasil").innerText = "Luas persegi adalah: " + luas;
+      }
+    }
+  </script>
+</body>
+</html>
